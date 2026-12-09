@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg-gm" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070913" />
+      <stop offset="50%" stop-color="#130f29" />
+      <stop offset="100%" stop-color="#220c26" />
+    </linearGradient>
+    <linearGradient id="eye-grad" x1="180" y1="225" x2="620" y2="225" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="50%" stop-color="#d946ef" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <radialGradient id="iris-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="45%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="85%" stop-color="#ec4899" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#0f0a1e" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg-gm)" />
+
+  <!-- Diagnostic Grid -->
+  <g stroke="#a855f7" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 75 H800 M0 150 H800 M0 225 H800 M0 300 H800 M0 375 H800" />
+    <path d="M100 0 V450 M200 0 V450 M300 0 V450 M400 0 V450 M500 0 V450 M600 0 V450 M700 0 V450" />
+  </g>
+
+  <!-- Outer Scan Brackets -->
+  <g stroke="#c084fc" stroke-width="2.5" stroke-opacity="0.65">
+    <path d="M150 140 V110 H185" />
+    <path d="M650 140 V110 H615" />
+    <path d="M150 310 V340 H185" />
+    <path d="M650 310 V340 H615" />
+  </g>
+
+  <!-- Stylized Eye Contour -->
+  <path d="M175 225 C255 125, 545 125, 625 225 C545 325, 255 325, 175 225 Z" fill="#100c22" fill-opacity="0.85" stroke="url(#eye-grad)" stroke-width="3.5" />
+
+  <!-- Iris & Pupil -->
+  <circle cx="400" cy="225" r="76" fill="url(#iris-grad)" stroke="#d946ef" stroke-width="2.5" />
+  <circle cx="400" cy="225" r="54" stroke="#f472b6" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5" />
+  <circle cx="400" cy="225" r="28" fill="#06040d" stroke="#c084fc" stroke-width="2" />
+  <circle cx="414" cy="211" r="8" fill="#ffffff" fill-opacity="0.7" />
+
+  <!-- Non-Contact Scan Beam -->
+  <line x1="220" y1="225" x2="580" y2="225" stroke="#f472b6" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="8 6" />
+
+  <!-- Telemetry Pulse Line -->
+  <path d="M56 385 H215 L235 365 L252 402 L272 350 L292 396 L310 385 H470" stroke="#a855f7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- UI Chips -->
+  <rect x="44" y="36" width="248" height="36" rx="18" fill="#140f26" fill-opacity="0.9" stroke="#a855f7" stroke-opacity="0.45" />
+  <circle cx="66" cy="54" r="5" fill="#c084fc" />
+  <text x="82" y="59" fill="#f3e8ff" font-family="Inter, sans-serif" font-size="13" font-weight="600">Non-Contact Eye Monitoring</text>
+
+  <rect x="536" y="370" width="220" height="36" rx="18" fill="#140f26" fill-opacity="0.9" stroke="#ec4899" stroke-opacity="0.45" />
+  <text x="558" y="393" fill="#fbcfe8" font-family="Inter, sans-serif" font-size="13" font-weight="600">Healthcare Screening</text>
+</svg>
