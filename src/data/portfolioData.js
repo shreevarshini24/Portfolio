@@ -15,9 +15,8 @@ export const SOCIAL_CONFIG = {
   githubUsername: 'shreevarshini24',
   linkedinUrl: 'https://www.linkedin.com/in/shree-varshini-lakshmanan-7804b1381',
   linkedinHandle: 'shree-varshini-lakshmanan-7804b1381',
-  // Replace with your real email address when ready
-  email: 'shreevarshini.contact@example.com',
-  isEmailPlaceholder: true,
+  email: 'shreevarshinil24@gmail.com',
+  isEmailPlaceholder: false,
   // Place your PDF in /public and update the path below if you rename it
   resumeUrl: '/Shree_Varshini_Lakshmanan_Resume.pdf',
 };
@@ -212,8 +211,8 @@ export const EDUCATION_DATA = [
   },
   {
     id: 'hsc',
-    institution: 'Higher Secondary Education (Class XII)',
-    degree: 'Higher Secondary Certificate',
+    institution: 'SSM Lakshmi Ammal Matric Hr Sec School',
+    degree: 'Higher Secondary Certificate (Class XII)',
     period: 'Completed',
     score: '94%',
     highlights: [
@@ -223,8 +222,8 @@ export const EDUCATION_DATA = [
   },
   {
     id: 'sslc',
-    institution: 'Secondary School Leaving Certificate (Class X)',
-    degree: 'SSLC',
+    institution: 'SSM Lakshmi Ammal Matric Hr Sec School',
+    degree: 'SSLC (Class X)',
     period: 'Completed',
     score: '92%',
     highlights: [

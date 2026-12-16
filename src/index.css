@@ -236,6 +236,16 @@ code {
   border-color: var(--pink-400);
 }
 
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.spin {
+  animation: spinRing 1s linear infinite;
+}
+
 .social-icon-btn {
   width: 42px;
   height: 42px;
@@ -338,6 +348,7 @@ code {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  margin-left: auto;
 }
 
 .navbar__toggle {
@@ -1513,9 +1524,9 @@ code {
    ========================================================================== */
 .contact__grid {
   display: grid;
-  grid-template-columns: 0.85fr 1.15fr;
-  gap: 1.75rem;
-  align-items: start;
+  grid-template-columns: 1fr;
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 .contact__info {

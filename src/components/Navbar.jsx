@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Menu, X, Sparkles } from 'lucide-react';
-import { PERSONAL_INFO } from '../data/portfolioData';
+import { Menu, X } from 'lucide-react';
 
 const NAV_LINKS = [
   { id: 'home', label: 'Home' },
@@ -57,23 +56,6 @@ export default function Navbar() {
   return (
     <header className={`navbar ${isScrolled ? 'navbar--scrolled' : ''}`}>
       <div className="container navbar__inner">
-        <a
-          href="#home"
-          className="navbar__brand"
-          onClick={(e) => {
-            e.preventDefault();
-            handleNavClick('home');
-          }}
-          aria-label={`${PERSONAL_INFO.name} Home`}
-        >
-          <span className="navbar__brand-icon" aria-hidden="true">
-            <Sparkles size={16} />
-          </span>
-          <span className="navbar__brand-text">
-            Shree<span className="gradient-text">.dev</span>
-          </span>
-        </a>
-
         <nav className="navbar__links" aria-label="Primary navigation">
           {NAV_LINKS.map((link) => (
             <a
